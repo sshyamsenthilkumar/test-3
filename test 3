@@ -1,0 +1,64 @@
+      1, Explain ABOUT BOUNDARY VALUE ANALYSIS & Equivalence Partition :
+
+              * Boundary Value Analysis is a black-box testing technique that focuses on testing values at the edges (boundaries) of input ranges because errors
+often occur at these extreme points.
+
+Equivalence partition :
+    * Divide the input domain: Identify the different sets of inputs based on the software's requirements.
+    *These sets are divided into partitions of equivalent data valid or invalid.
+    * For example, if a system accepts numbers between 1 and 100, the partitions.
+
+valid - 1 -100
+invalid - 0 or less.
+invalid - more than 100.
+
+2, Explain about Software Requirement Types :
+   There are three types.
+     * functional requirements.
+     * non-functional requirements.
+     * domain requirements.
+
+-> functional :
+* user authentication ;
+the system must allow users to logs in using username and password .
+* search functionality ;
+the software should enable users to search of the product .
+* report generation ;
+the system generate the software needs .
+
+-> Non-functional :
+* performance.
+* usability .
+* reliability .
+* security .
+
+-> domain :
+* the domain has the software must comply handling.
+* the system should be standard for financial reporting.
+* the system support various type of payment gateways.
+
+4, What is Use case Testing? Give some examples:
+     *test case using the black box testing technique that help verify that software expect that real users.
+
+         Examples :
+            * search that product.
+            * add products to the cart .
+            * check out the product .
+
+3 , State Transition Testing with State Diagram & tabular column :
+
+Diagram:
+                                               Transection done ---→ whitwral amount ---→ collect your cash 
+
+Card insert -----→ Reading your card ----→ Enter the pin ----→                                             ----→ collect card
+                            
+                            Back to home <----Transection failed
+
+
+Tabular column:
+         S.no       description     valid     invalid
+          1         card insert      yes        no
+          2         enter pin        yes        no
+          3         wrong pin        no         yes
+          4         correct pin      yes        no
+          5        transection done  yes        no
